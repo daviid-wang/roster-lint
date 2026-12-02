@@ -4,6 +4,9 @@
 *.csv
 !samples/**
 
+#leave CLAUDE files in the repo
+CLAUDE.md
+
 # Logs
 logs
 *.log
