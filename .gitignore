@@ -1,3 +1,9 @@
+# Never commit real rosters
+*.xlsx
+*.xls
+*.csv
+!samples/**
+
 # Logs
 logs
 *.log
